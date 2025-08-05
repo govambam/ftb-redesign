@@ -407,7 +407,7 @@ export default function Index() {
               <CardContent>
                 <div className="space-y-3">
                   <div>
-                    <h4 className="font-semibold text-golf-green-dark mb-2">
+                    <h4 className="font-semibold text-masters-green-deep mb-2">
                       Team Matchups
                     </h4>
                     <div className="space-y-2">
