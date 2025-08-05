@@ -143,9 +143,9 @@ export default function Index() {
               </CardContent>
             </Card>
 
-            <Card className="text-center border-golf-green/20 hover:shadow-lg transition-shadow">
+            <Card className="text-center border-masters-gold/20 hover:shadow-lg transition-shadow">
               <CardHeader>
-                <Users className="h-8 w-8 text-golf-green mx-auto mb-2" />
+                <Users className="h-8 w-8 text-masters-gold mx-auto mb-2" />
                 <CardTitle className="text-lg">Players</CardTitle>
               </CardHeader>
               <CardContent>
@@ -156,9 +156,9 @@ export default function Index() {
               </CardContent>
             </Card>
 
-            <Card className="text-center border-golf-green/20 hover:shadow-lg transition-shadow">
+            <Card className="text-center border-masters-gold/20 hover:shadow-lg transition-shadow">
               <CardHeader>
-                <Trophy className="h-8 w-8 text-golf-green mx-auto mb-2" />
+                <Trophy className="h-8 w-8 text-masters-gold mx-auto mb-2" />
                 <CardTitle className="text-lg">Format</CardTitle>
               </CardHeader>
               <CardContent>
@@ -171,9 +171,9 @@ export default function Index() {
               </CardContent>
             </Card>
 
-            <Card className="text-center border-golf-green/20 hover:shadow-lg transition-shadow">
+            <Card className="text-center border-masters-gold/20 hover:shadow-lg transition-shadow">
               <CardHeader>
-                <CalendarDays className="h-8 w-8 text-golf-green mx-auto mb-2" />
+                <CalendarDays className="h-8 w-8 text-masters-gold mx-auto mb-2" />
                 <CardTitle className="text-lg">Duration</CardTitle>
               </CardHeader>
               <CardContent>
