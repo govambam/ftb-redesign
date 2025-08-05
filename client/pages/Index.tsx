@@ -63,14 +63,14 @@ function CountdownTimer() {
 
   if (isCountdownFinished) {
     return (
-      <p className="text-lg md:text-xl text-golf-green font-medium mt-4">
+      <p className="text-lg md:text-xl text-masters-gold font-medium mt-4">
         🏆 Tournament Day!
       </p>
     );
   }
 
   return (
-    <p className="text-lg md:text-xl text-golf-green mt-4 countdown-text">
+    <p className="text-lg md:text-xl text-masters-gold mt-4 countdown-text">
       Tournament starts in {timeLeft.days} days, {timeLeft.hours} hours, and{" "}
       {timeLeft.minutes} minutes
     </p>
