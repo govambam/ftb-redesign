@@ -660,10 +660,10 @@ export default function Index() {
           </div>
 
           <div className="mt-12">
-            <Card className="border-golf-green/20">
+            <Card className="border-masters-green/20">
               <CardHeader>
-                <Clock className="h-8 w-8 text-golf-green mb-2" />
-                <CardTitle>Daily Schedule</CardTitle>
+                <Clock className="h-8 w-8 text-masters-gold mb-2" />
+                <CardTitle className="text-masters-green-deep">Daily Schedule</CardTitle>
               </CardHeader>
               <CardContent>
                 <div className="grid md:grid-cols-3 gap-6">
