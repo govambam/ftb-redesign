@@ -289,7 +289,7 @@ export default function Index() {
             </Link>
 
             <Link to="/quicksands" className="group">
-              <Card className="overflow-hidden border-golf-green/20 hover:shadow-xl hover:border-golf-green/40 transition-all duration-300 cursor-pointer group-hover:scale-[1.02]">
+              <Card className="overflow-hidden border-masters-green/20 hover:shadow-xl hover:border-masters-gold/40 transition-all duration-300 cursor-pointer group-hover:scale-[1.02]">
                 <div
                   className="h-48 relative bg-cover bg-center bg-no-repeat"
                   style={{
