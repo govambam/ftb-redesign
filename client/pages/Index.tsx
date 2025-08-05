@@ -546,7 +546,7 @@ export default function Index() {
                   $10 per Par 3 on both courses
                 </p>
                 <ul className="text-xs text-muted-foreground space-y-1">
-                  <li>�� Must be on the green to win</li>
+                  <li>• Must be on the green to win</li>
                   <li>• Ties carry over to next Par 3 ($20, $30, etc.)</li>
                   <li>• Multiple opportunities to win</li>
                 </ul>
@@ -624,10 +624,10 @@ export default function Index() {
             </div>
 
             <div>
-              <Card className="border-golf-green/20">
+              <Card className="border-masters-green/20">
                 <CardHeader>
-                  <Hotel className="h-8 w-8 text-golf-green mb-2" />
-                  <CardTitle>Accommodation</CardTitle>
+                  <Hotel className="h-8 w-8 text-masters-gold mb-2" />
+                  <CardTitle className="text-masters-green-deep">Accommodation</CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <Link to="/inn">
