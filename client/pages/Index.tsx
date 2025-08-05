@@ -128,9 +128,9 @@ export default function Index() {
       <section className="py-12 md:py-16 px-4">
         <div className="container mx-auto">
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
-            <Card className="text-center border-golf-green/20 hover:shadow-lg transition-shadow">
+            <Card className="text-center border-masters-gold/20 hover:shadow-lg transition-shadow">
               <CardHeader>
-                <MapPin className="h-8 w-8 text-golf-green mx-auto mb-2" />
+                <MapPin className="h-8 w-8 text-masters-gold mx-auto mb-2" />
                 <CardTitle className="text-lg">Location</CardTitle>
               </CardHeader>
               <CardContent>
