@@ -338,7 +338,7 @@ export default function Index() {
       <section id="formats" className="py-20 px-4">
         <div className="container mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-golf-green-dark mb-4">
+            <h2 className="text-4xl font-bold text-masters-green-deep mb-4">
               Tournament Format
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
