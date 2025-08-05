@@ -437,14 +437,14 @@ export default function Index() {
             </Card>
           </div>
 
-          <div className="bg-golf-green/5 rounded-lg p-6 mb-8">
-            <h3 className="text-xl font-bold text-golf-green-dark mb-4 text-center">
+          <div className="bg-masters-green/5 rounded-lg p-6 mb-8">
+            <h3 className="text-xl font-bold text-masters-green-deep mb-4 text-center">
               Players
             </h3>
             <div className="grid md:grid-cols-4 gap-4 text-center">
-              <div className="bg-white rounded-lg p-4 border border-golf-green/20">
-                <Trophy className="h-8 w-8 text-golf-green mx-auto mb-2" />
-                <h4 className="font-semibold text-golf-green-dark">
+              <div className="bg-white rounded-lg p-4 border border-masters-gold/20">
+                <Trophy className="h-8 w-8 text-masters-gold mx-auto mb-2" />
+                <h4 className="font-semibold text-masters-green-deep">
                   Patrick Triggs
                 </h4>
                 <p className="text-xs text-muted-foreground">Birthday Legend</p>
