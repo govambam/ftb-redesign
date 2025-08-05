@@ -668,7 +668,7 @@ export default function Index() {
               <CardContent>
                 <div className="grid md:grid-cols-3 gap-6">
                   <div>
-                    <h4 className="font-semibold text-golf-green-dark mb-2">
+                    <h4 className="font-semibold text-masters-green-deep mb-2">
                       Friday, September 6
                     </h4>
                     <ul className="text-sm text-muted-foreground space-y-1">
@@ -685,7 +685,7 @@ export default function Index() {
                     </ul>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-golf-green-dark mb-2">
+                    <h4 className="font-semibold text-masters-green-deep mb-2">
                       Saturday, September 7
                     </h4>
                     <ul className="text-sm text-muted-foreground space-y-1">
@@ -696,7 +696,7 @@ export default function Index() {
                     </ul>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-golf-green-dark mb-2">
+                    <h4 className="font-semibold text-masters-green-deep mb-2">
                       Sunday, September 8
                     </h4>
                     <ul className="text-sm text-muted-foreground space-y-1">
