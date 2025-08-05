@@ -303,10 +303,10 @@ export default function Index() {
                 </div>
                 <CardHeader>
                   <div className="flex items-center justify-between">
-                    <CardTitle className="text-golf-green-dark group-hover:text-golf-green transition-colors">
+                    <CardTitle className="text-masters-green-deep group-hover:text-masters-gold transition-colors">
                       Quicksands
                     </CardTitle>
-                    <ChevronDown className="h-4 w-4 text-golf-green/60 rotate-[-90deg] group-hover:translate-x-1 transition-transform" />
+                    <ChevronDown className="h-4 w-4 text-masters-gold/60 rotate-[-90deg] group-hover:translate-x-1 transition-transform" />
                   </div>
                   <CardDescription>
                     Par 3 Course • 14 Holes • Short Course Challenge
