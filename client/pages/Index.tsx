@@ -309,7 +309,7 @@ export default function Index() {
                     <ChevronDown className="h-4 w-4 text-masters-gold/60 rotate-[-90deg] group-hover:translate-x-1 transition-transform" />
                   </div>
                   <CardDescription>
-                    Par 3 Course • 14 Holes • Short Course Challenge
+                    Par 3 Course • 14 Holes ��� Short Course Challenge
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
@@ -470,16 +470,16 @@ export default function Index() {
             </div>
           </div>
 
-          <div className="bg-golf-green/5 rounded-lg p-8">
-            <h3 className="text-2xl font-bold text-golf-green-dark mb-6 text-center">
+          <div className="bg-masters-green/5 rounded-lg p-8">
+            <h3 className="text-2xl font-bold text-masters-green-deep mb-6 text-center">
               High Stakes, Higher Handicaps
             </h3>
 
-            <div className="bg-white rounded-lg p-4 mb-6 border border-golf-green/20 text-center">
-              <h4 className="font-bold text-golf-green-dark mb-2">
+            <div className="bg-white rounded-lg p-4 mb-6 border border-masters-gold/20 text-center">
+              <h4 className="font-bold text-masters-green-deep mb-2">
                 Tournament Buy-In
               </h4>
-              <p className="text-3xl font-bold text-golf-green">$100</p>
+              <p className="text-3xl font-bold text-masters-gold">$100</p>
               <p className="text-sm text-muted-foreground">per player</p>
             </div>
 
