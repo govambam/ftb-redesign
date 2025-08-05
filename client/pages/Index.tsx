@@ -552,8 +552,8 @@ export default function Index() {
                 </ul>
               </div>
 
-              <div className="bg-white rounded-lg p-4 border border-golf-green/20">
-                <h4 className="font-semibold text-golf-green-dark mb-3 text-center">
+              <div className="bg-white rounded-lg p-4 border border-masters-gold/20">
+                <h4 className="font-semibold text-masters-green-deep mb-3 text-center">
                   Long Drive
                 </h4>
                 <p className="text-sm text-muted-foreground text-center mb-2">
