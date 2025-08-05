@@ -360,7 +360,7 @@ export default function Index() {
                 <div className="space-y-3">
                   <div className="flex justify-between items-center">
                     <span className="text-sm text-muted-foreground">Eagle</span>
-                    <span className="font-semibold text-golf-green">
+                    <span className="font-semibold text-masters-gold">
                       8 points
                     </span>
                   </div>
@@ -368,19 +368,19 @@ export default function Index() {
                     <span className="text-sm text-muted-foreground">
                       Birdie
                     </span>
-                    <span className="font-semibold text-golf-green">
+                    <span className="font-semibold text-masters-gold">
                       4 points
                     </span>
                   </div>
                   <div className="flex justify-between items-center">
                     <span className="text-sm text-muted-foreground">Par</span>
-                    <span className="font-semibold text-golf-green">
+                    <span className="font-semibold text-masters-gold">
                       2 points
                     </span>
                   </div>
                   <div className="flex justify-between items-center">
                     <span className="text-sm text-muted-foreground">Bogey</span>
-                    <span className="font-semibold text-golf-green">
+                    <span className="font-semibold text-masters-gold">
                       1 point
                     </span>
                   </div>
@@ -388,7 +388,7 @@ export default function Index() {
                     <span className="text-sm text-muted-foreground">
                       Double Bogey+
                     </span>
-                    <span className="font-semibold text-golf-green">
+                    <span className="font-semibold text-masters-gold">
                       0 points
                     </span>
                   </div>
