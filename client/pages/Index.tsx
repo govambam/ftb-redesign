@@ -143,10 +143,10 @@ export default function Index() {
               </CardContent>
             </Card>
 
-            <Card className="text-center border-masters-gold/20 hover:shadow-lg transition-shadow">
+            <Card className="text-center border-masters-green/20 hover:shadow-lg hover:border-masters-gold/40 transition-all">
               <CardHeader>
                 <Users className="h-8 w-8 text-masters-gold mx-auto mb-2" />
-                <CardTitle className="text-lg">Players</CardTitle>
+                <CardTitle className="text-lg text-masters-green-deep">Players</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-sm text-muted-foreground">4 Players</p>
@@ -156,10 +156,10 @@ export default function Index() {
               </CardContent>
             </Card>
 
-            <Card className="text-center border-masters-gold/20 hover:shadow-lg transition-shadow">
+            <Card className="text-center border-masters-green/20 hover:shadow-lg hover:border-masters-gold/40 transition-all">
               <CardHeader>
                 <Trophy className="h-8 w-8 text-masters-gold mx-auto mb-2" />
-                <CardTitle className="text-lg">Format</CardTitle>
+                <CardTitle className="text-lg text-masters-green-deep">Format</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-sm text-muted-foreground">
@@ -171,10 +171,10 @@ export default function Index() {
               </CardContent>
             </Card>
 
-            <Card className="text-center border-masters-gold/20 hover:shadow-lg transition-shadow">
+            <Card className="text-center border-masters-green/20 hover:shadow-lg hover:border-masters-gold/40 transition-all">
               <CardHeader>
                 <CalendarDays className="h-8 w-8 text-masters-gold mx-auto mb-2" />
-                <CardTitle className="text-lg">Duration</CardTitle>
+                <CardTitle className="text-lg text-masters-green-deep">Duration</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-sm text-muted-foreground">
