@@ -568,7 +568,7 @@ export default function Index() {
             </div>
 
             <div className="mt-6 text-center">
-              <Badge className="bg-golf-green/10 text-golf-green-dark border-golf-green/20">
+              <Badge className="bg-masters-gold/10 text-masters-green-deep border-masters-gold/20">
                 $100 Buy-in per Player • Total Prize Pool: $400
               </Badge>
             </div>
