@@ -63,16 +63,16 @@ function CountdownTimer() {
 
   if (isCountdownFinished) {
     return (
-      <p className="text-lg md:text-xl text-golf-green font-medium mt-4">
-        🏆 Tournament Day!
+      <p className="text-lg md:text-xl text-masters-green font-medium mt-4">
+        <span className="text-masters-gold-accent">🏆</span> Tournament Day!
       </p>
     );
   }
 
   return (
-    <p className="text-lg md:text-xl text-golf-green mt-4 countdown-text">
-      Tournament starts in {timeLeft.days} days, {timeLeft.hours} hours, and{" "}
-      {timeLeft.minutes} minutes
+    <p className="text-lg md:text-xl text-masters-green mt-4 countdown-text">
+      Tournament starts in <span className="text-masters-gold font-semibold">{timeLeft.days} days</span>, <span className="text-masters-gold font-semibold">{timeLeft.hours} hours</span>, and{" "}
+      <span className="text-masters-gold font-semibold">{timeLeft.minutes} minutes</span>
     </p>
   );
 }
@@ -86,12 +86,12 @@ export default function Index() {
       {/* Hero Section */}
       <section className="py-12 md:py-20 px-4">
         <div className="container mx-auto text-center">
-          <Badge className="mb-4 bg-golf-green text-white text-sm md:text-base">
+          <Badge className="mb-4 bg-masters-green text-masters-cream text-sm md:text-base">
             September 6-8, 2024
           </Badge>
-          <h1 className="text-3xl sm:text-5xl md:text-7xl font-bold text-golf-green-dark mb-6 leading-tight">
+          <h1 className="text-3xl sm:text-5xl md:text-7xl font-bold text-masters-green-deep mb-6 leading-tight">
             Fore the Boy
-            <span className="block text-golf-green">Golf Getaway</span>
+            <span className="block text-masters-gold-accent">Golf Getaway</span>
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto px-4">
             Celebrating another year with Patrick Triggs with an epic weekend of
@@ -102,7 +102,7 @@ export default function Index() {
             <Link to="/scoring">
               <Button
                 size="lg"
-                className="bg-golf-green hover:bg-golf-green-dark w-full sm:w-auto"
+                className="bg-masters-green hover:bg-masters-green-deep w-full sm:w-auto"
               >
                 View Scoring Format
               </Button>
@@ -110,7 +110,7 @@ export default function Index() {
             <Button
               size="lg"
               variant="outline"
-              className="border-golf-green text-golf-green hover:bg-golf-green/5 w-full sm:w-auto"
+              className="border-masters-gold text-masters-gold hover:bg-masters-gold/10 w-full sm:w-auto"
               onClick={() =>
                 document
                   .getElementById("courses")
@@ -128,10 +128,10 @@ export default function Index() {
       <section className="py-12 md:py-16 px-4">
         <div className="container mx-auto">
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
-            <Card className="text-center border-golf-green/20 hover:shadow-lg transition-shadow">
+            <Card className="text-center border-masters-green/20 hover:shadow-lg hover:border-masters-gold/40 transition-all">
               <CardHeader>
-                <MapPin className="h-8 w-8 text-golf-green mx-auto mb-2" />
-                <CardTitle className="text-lg">Location</CardTitle>
+                <MapPin className="h-8 w-8 text-masters-gold mx-auto mb-2" />
+                <CardTitle className="text-lg text-masters-green-deep">Location</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-sm text-muted-foreground">
@@ -143,10 +143,10 @@ export default function Index() {
               </CardContent>
             </Card>
 
-            <Card className="text-center border-golf-green/20 hover:shadow-lg transition-shadow">
+            <Card className="text-center border-masters-green/20 hover:shadow-lg hover:border-masters-gold/40 transition-all">
               <CardHeader>
-                <Users className="h-8 w-8 text-golf-green mx-auto mb-2" />
-                <CardTitle className="text-lg">Players</CardTitle>
+                <Users className="h-8 w-8 text-masters-gold mx-auto mb-2" />
+                <CardTitle className="text-lg text-masters-green-deep">Players</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-sm text-muted-foreground">4 Players</p>
@@ -156,10 +156,10 @@ export default function Index() {
               </CardContent>
             </Card>
 
-            <Card className="text-center border-golf-green/20 hover:shadow-lg transition-shadow">
+            <Card className="text-center border-masters-green/20 hover:shadow-lg hover:border-masters-gold/40 transition-all">
               <CardHeader>
-                <Trophy className="h-8 w-8 text-golf-green mx-auto mb-2" />
-                <CardTitle className="text-lg">Format</CardTitle>
+                <Trophy className="h-8 w-8 text-masters-gold mx-auto mb-2" />
+                <CardTitle className="text-lg text-masters-green-deep">Format</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-sm text-muted-foreground">
@@ -171,10 +171,10 @@ export default function Index() {
               </CardContent>
             </Card>
 
-            <Card className="text-center border-golf-green/20 hover:shadow-lg transition-shadow">
+            <Card className="text-center border-masters-green/20 hover:shadow-lg hover:border-masters-gold/40 transition-all">
               <CardHeader>
-                <CalendarDays className="h-8 w-8 text-golf-green mx-auto mb-2" />
-                <CardTitle className="text-lg">Duration</CardTitle>
+                <CalendarDays className="h-8 w-8 text-masters-gold mx-auto mb-2" />
+                <CardTitle className="text-lg text-masters-green-deep">Duration</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-sm text-muted-foreground">
@@ -191,7 +191,7 @@ export default function Index() {
       <section id="courses" className="py-20 px-4 bg-white/50">
         <div className="container mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-golf-green-dark mb-4">
+            <h2 className="text-4xl font-bold text-masters-green-deep mb-4">
               Gamble Sands Golf Courses
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
@@ -203,7 +203,7 @@ export default function Index() {
 
           <div className="grid lg:grid-cols-3 gap-8">
             <Link to="/scarecrow" className="group">
-              <Card className="overflow-hidden border-golf-green/20 hover:shadow-xl hover:border-golf-green/40 transition-all duration-300 cursor-pointer group-hover:scale-[1.02]">
+              <Card className="overflow-hidden border-masters-green/20 hover:shadow-xl hover:border-masters-gold/40 transition-all duration-300 cursor-pointer group-hover:scale-[1.02]">
                 <div
                   className="h-48 relative bg-cover bg-center bg-no-repeat"
                   style={{
@@ -217,10 +217,10 @@ export default function Index() {
                 </div>
                 <CardHeader>
                   <div className="flex items-center justify-between">
-                    <CardTitle className="text-golf-green-dark group-hover:text-golf-green transition-colors">
+                    <CardTitle className="text-masters-green-deep group-hover:text-masters-gold transition-colors">
                       Scarecrow
                     </CardTitle>
-                    <ChevronDown className="h-4 w-4 text-golf-green/60 rotate-[-90deg] group-hover:translate-x-1 transition-transform" />
+                    <ChevronDown className="h-4 w-4 text-masters-gold/60 rotate-[-90deg] group-hover:translate-x-1 transition-transform" />
                   </div>
                   <CardDescription>
                     Par 71 • 6,261 yards • Links-Style Layout
@@ -233,12 +233,12 @@ export default function Index() {
                     wide fairways and strategic bunkering.
                   </p>
                   <div className="flex justify-between items-center">
-                    <Badge variant="secondary">Saturday 3:05 PM</Badge>
-                    <span className="text-sm font-semibold text-golf-green">
+                    <Badge variant="secondary" className="border-masters-gold/20">Saturday 3:05 PM</Badge>
+                    <span className="text-sm font-semibold text-masters-gold">
                       Round 1
                     </span>
                   </div>
-                  <div className="mt-3 text-xs text-golf-green font-medium opacity-0 group-hover:opacity-100 transition-opacity">
+                  <div className="mt-3 text-xs text-masters-gold font-medium opacity-0 group-hover:opacity-100 transition-opacity">
                     Click for detailed course information →
                   </div>
                 </CardContent>
@@ -246,7 +246,7 @@ export default function Index() {
             </Link>
 
             <Link to="/gamble-sands" className="group">
-              <Card className="overflow-hidden border-golf-green/20 hover:shadow-xl hover:border-golf-green/40 transition-all duration-300 cursor-pointer group-hover:scale-[1.02]">
+              <Card className="overflow-hidden border-masters-green/20 hover:shadow-xl hover:border-masters-gold/40 transition-all duration-300 cursor-pointer group-hover:scale-[1.02]">
                 <div
                   className="h-48 relative bg-cover bg-center bg-no-repeat"
                   style={{
@@ -260,10 +260,10 @@ export default function Index() {
                 </div>
                 <CardHeader>
                   <div className="flex items-center justify-between">
-                    <CardTitle className="text-golf-green-dark group-hover:text-golf-green transition-colors">
+                    <CardTitle className="text-masters-green-deep group-hover:text-masters-gold transition-colors">
                       Gamble Sands
                     </CardTitle>
-                    <ChevronDown className="h-4 w-4 text-golf-green/60 rotate-[-90deg] group-hover:translate-x-1 transition-transform" />
+                    <ChevronDown className="h-4 w-4 text-masters-gold/60 rotate-[-90deg] group-hover:translate-x-1 transition-transform" />
                   </div>
                   <CardDescription>
                     Par 72 • 6,389 yards • Signature Course
@@ -276,12 +276,12 @@ export default function Index() {
                     experience in the heart of Washington.
                   </p>
                   <div className="flex justify-between items-center">
-                    <Badge variant="secondary">Sunday 10:20 AM</Badge>
-                    <span className="text-sm font-semibold text-golf-green">
+                    <Badge variant="secondary" className="border-masters-gold/20">Sunday 10:20 AM</Badge>
+                    <span className="text-sm font-semibold text-masters-gold">
                       Round 2
                     </span>
                   </div>
-                  <div className="mt-3 text-xs text-golf-green font-medium opacity-0 group-hover:opacity-100 transition-opacity">
+                  <div className="mt-3 text-xs text-masters-gold font-medium opacity-0 group-hover:opacity-100 transition-opacity">
                     Click for detailed course information →
                   </div>
                 </CardContent>
@@ -289,7 +289,7 @@ export default function Index() {
             </Link>
 
             <Link to="/quicksands" className="group">
-              <Card className="overflow-hidden border-golf-green/20 hover:shadow-xl hover:border-golf-green/40 transition-all duration-300 cursor-pointer group-hover:scale-[1.02]">
+              <Card className="overflow-hidden border-masters-green/20 hover:shadow-xl hover:border-masters-gold/40 transition-all duration-300 cursor-pointer group-hover:scale-[1.02]">
                 <div
                   className="h-48 relative bg-cover bg-center bg-no-repeat"
                   style={{
@@ -303,10 +303,10 @@ export default function Index() {
                 </div>
                 <CardHeader>
                   <div className="flex items-center justify-between">
-                    <CardTitle className="text-golf-green-dark group-hover:text-golf-green transition-colors">
+                    <CardTitle className="text-masters-green-deep group-hover:text-masters-gold transition-colors">
                       Quicksands
                     </CardTitle>
-                    <ChevronDown className="h-4 w-4 text-golf-green/60 rotate-[-90deg] group-hover:translate-x-1 transition-transform" />
+                    <ChevronDown className="h-4 w-4 text-masters-gold/60 rotate-[-90deg] group-hover:translate-x-1 transition-transform" />
                   </div>
                   <CardDescription>
                     Par 3 Course • 14 Holes • Short Course Challenge
@@ -319,12 +319,12 @@ export default function Index() {
                     valley views.
                   </p>
                   <div className="flex justify-between items-center">
-                    <Badge variant="secondary">Sunday 5:00 PM</Badge>
-                    <span className="text-sm font-semibold text-golf-green">
+                    <Badge variant="secondary" className="border-masters-gold/20">Sunday 5:00 PM</Badge>
+                    <span className="text-sm font-semibold text-masters-gold">
                       Round 3
                     </span>
                   </div>
-                  <div className="mt-3 text-xs text-golf-green font-medium opacity-0 group-hover:opacity-100 transition-opacity">
+                  <div className="mt-3 text-xs text-masters-gold font-medium opacity-0 group-hover:opacity-100 transition-opacity">
                     Click for detailed course information →
                   </div>
                 </CardContent>
@@ -338,7 +338,7 @@ export default function Index() {
       <section id="formats" className="py-20 px-4">
         <div className="container mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-golf-green-dark mb-4">
+            <h2 className="text-4xl font-bold text-masters-green-deep mb-4">
               Tournament Format
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
@@ -348,10 +348,10 @@ export default function Index() {
           </div>
 
           <div className="grid lg:grid-cols-2 gap-8 mb-12">
-            <Card className="border-golf-green/20">
+            <Card className="border-masters-green/20">
               <CardHeader>
-                <Trophy className="h-8 w-8 text-golf-green mb-2" />
-                <CardTitle>Modified Stableford Scoring</CardTitle>
+                <Trophy className="h-8 w-8 text-masters-gold mb-2" />
+                <CardTitle className="text-masters-green-deep">Modified Stableford Scoring</CardTitle>
                 <CardDescription>
                   Scarecrow & Gamble Sands Rounds
                 </CardDescription>
@@ -360,7 +360,7 @@ export default function Index() {
                 <div className="space-y-3">
                   <div className="flex justify-between items-center">
                     <span className="text-sm text-muted-foreground">Eagle</span>
-                    <span className="font-semibold text-golf-green">
+                    <span className="font-semibold text-masters-gold">
                       8 points
                     </span>
                   </div>
@@ -368,19 +368,19 @@ export default function Index() {
                     <span className="text-sm text-muted-foreground">
                       Birdie
                     </span>
-                    <span className="font-semibold text-golf-green">
+                    <span className="font-semibold text-masters-gold">
                       4 points
                     </span>
                   </div>
                   <div className="flex justify-between items-center">
                     <span className="text-sm text-muted-foreground">Par</span>
-                    <span className="font-semibold text-golf-green">
+                    <span className="font-semibold text-masters-gold">
                       2 points
                     </span>
                   </div>
                   <div className="flex justify-between items-center">
                     <span className="text-sm text-muted-foreground">Bogey</span>
-                    <span className="font-semibold text-golf-green">
+                    <span className="font-semibold text-masters-gold">
                       1 point
                     </span>
                   </div>
@@ -388,7 +388,7 @@ export default function Index() {
                     <span className="text-sm text-muted-foreground">
                       Double Bogey+
                     </span>
-                    <span className="font-semibold text-golf-green">
+                    <span className="font-semibold text-masters-gold">
                       0 points
                     </span>
                   </div>
@@ -396,10 +396,10 @@ export default function Index() {
               </CardContent>
             </Card>
 
-            <Card className="border-golf-green/20">
+            <Card className="border-masters-green/20">
               <CardHeader>
-                <Users className="h-8 w-8 text-golf-green mb-2" />
-                <CardTitle>2-Man Stableford Scramble</CardTitle>
+                <Users className="h-8 w-8 text-masters-gold mb-2" />
+                <CardTitle className="text-masters-green-deep">2-Man Stableford Scramble</CardTitle>
                 <CardDescription>
                   Quicksands Par 3 Course (14 holes)
                 </CardDescription>
@@ -407,7 +407,7 @@ export default function Index() {
               <CardContent>
                 <div className="space-y-3">
                   <div>
-                    <h4 className="font-semibold text-golf-green-dark mb-2">
+                    <h4 className="font-semibold text-masters-green-deep mb-2">
                       Team Matchups
                     </h4>
                     <div className="space-y-2">
@@ -437,99 +437,99 @@ export default function Index() {
             </Card>
           </div>
 
-          <div className="bg-golf-green/5 rounded-lg p-6 mb-8">
-            <h3 className="text-xl font-bold text-golf-green-dark mb-4 text-center">
+          <div className="bg-masters-green/5 rounded-lg p-6 mb-8">
+            <h3 className="text-xl font-bold text-masters-green-deep mb-4 text-center">
               Players
             </h3>
             <div className="grid md:grid-cols-4 gap-4 text-center">
-              <div className="bg-white rounded-lg p-4 border border-golf-green/20">
-                <Trophy className="h-8 w-8 text-golf-green mx-auto mb-2" />
-                <h4 className="font-semibold text-golf-green-dark">
+              <div className="bg-white rounded-lg p-4 border border-masters-gold/20">
+                <Trophy className="h-8 w-8 text-masters-gold mx-auto mb-2" />
+                <h4 className="font-semibold text-masters-green-deep">
                   Patrick Triggs
                 </h4>
                 <p className="text-xs text-muted-foreground">Birthday Legend</p>
               </div>
-              <div className="bg-white rounded-lg p-4 border border-golf-green/20">
-                <Users className="h-8 w-8 text-golf-green mx-auto mb-2" />
-                <h4 className="font-semibold text-golf-green-dark">
+              <div className="bg-white rounded-lg p-4 border border-masters-gold/20">
+                <Users className="h-8 w-8 text-masters-gold mx-auto mb-2" />
+                <h4 className="font-semibold text-masters-green-deep">
                   Ivan Gomez
                 </h4>
               </div>
-              <div className="bg-white rounded-lg p-4 border border-golf-green/20">
-                <Users className="h-8 w-8 text-golf-green mx-auto mb-2" />
-                <h4 className="font-semibold text-golf-green-dark">
+              <div className="bg-white rounded-lg p-4 border border-masters-gold/20">
+                <Users className="h-8 w-8 text-masters-gold mx-auto mb-2" />
+                <h4 className="font-semibold text-masters-green-deep">
                   Jack Cavanaugh
                 </h4>
               </div>
-              <div className="bg-white rounded-lg p-4 border border-golf-green/20">
-                <Users className="h-8 w-8 text-golf-green mx-auto mb-2" />
-                <h4 className="font-semibold text-golf-green-dark">
+              <div className="bg-white rounded-lg p-4 border border-masters-gold/20">
+                <Users className="h-8 w-8 text-masters-gold mx-auto mb-2" />
+                <h4 className="font-semibold text-masters-green-deep">
                   Marshall Raiskin
                 </h4>
               </div>
             </div>
           </div>
 
-          <div className="bg-golf-green/5 rounded-lg p-8">
-            <h3 className="text-2xl font-bold text-golf-green-dark mb-6 text-center">
+          <div className="bg-masters-green/5 rounded-lg p-8">
+            <h3 className="text-2xl font-bold text-masters-green-deep mb-6 text-center">
               High Stakes, Higher Handicaps
             </h3>
 
-            <div className="bg-white rounded-lg p-4 mb-6 border border-golf-green/20 text-center">
-              <h4 className="font-bold text-golf-green-dark mb-2">
+            <div className="bg-white rounded-lg p-4 mb-6 border border-masters-gold/20 text-center">
+              <h4 className="font-bold text-masters-green-deep mb-2">
                 Tournament Buy-In
               </h4>
-              <p className="text-3xl font-bold text-golf-green">$100</p>
+              <p className="text-3xl font-bold text-masters-gold">$100</p>
               <p className="text-sm text-muted-foreground">per player</p>
             </div>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
-              <Card className="text-center border-golf-green/20 bg-white">
+              <Card className="text-center border-masters-gold/20 bg-white">
                 <CardHeader className="pb-2">
-                  <Trophy className="h-8 w-8 text-golf-green mx-auto mb-2" />
-                  <CardTitle className="text-sm">Overall Champion</CardTitle>
+                  <Trophy className="h-8 w-8 text-masters-gold mx-auto mb-2" />
+                  <CardTitle className="text-sm text-masters-green-deep">Overall Champion</CardTitle>
                 </CardHeader>
                 <CardContent className="pt-0">
-                  <p className="text-xl font-bold text-golf-green mb-1">$120</p>
+                  <p className="text-xl font-bold text-masters-gold mb-1">$120</p>
                   <p className="text-xs text-muted-foreground">
                     Highest Stableford (Scarecrow + Gamble Sands + Team Score)
                   </p>
                 </CardContent>
               </Card>
 
-              <Card className="text-center border-golf-green/20 bg-white">
+              <Card className="text-center border-masters-gold/20 bg-white">
                 <CardHeader className="pb-2">
-                  <Trophy className="h-8 w-8 text-golf-green mx-auto mb-2" />
-                  <CardTitle className="text-sm">Overall Runner-up</CardTitle>
+                  <Trophy className="h-8 w-8 text-masters-gold mx-auto mb-2" />
+                  <CardTitle className="text-sm text-masters-green-deep">Overall Runner-up</CardTitle>
                 </CardHeader>
                 <CardContent className="pt-0">
-                  <p className="text-xl font-bold text-golf-green mb-1">$60</p>
+                  <p className="text-xl font-bold text-masters-gold mb-1">$60</p>
                   <p className="text-xs text-muted-foreground">
                     Second Place Overall Stableford
                   </p>
                 </CardContent>
               </Card>
 
-              <Card className="text-center border-golf-green/20 bg-white">
+              <Card className="text-center border-masters-gold/20 bg-white">
                 <CardHeader className="pb-2">
-                  <Users className="h-8 w-8 text-golf-green mx-auto mb-2" />
-                  <CardTitle className="text-sm">Team Champions</CardTitle>
+                  <Users className="h-8 w-8 text-masters-gold mx-auto mb-2" />
+                  <CardTitle className="text-sm text-masters-green-deep">Team Champions</CardTitle>
                 </CardHeader>
                 <CardContent className="pt-0">
-                  <p className="text-xl font-bold text-golf-green mb-1">$25</p>
+                  <p className="text-xl font-bold text-masters-gold mb-1">$25</p>
                   <p className="text-xs text-muted-foreground">
                     per player (Quicksands Scramble)
                   </p>
                 </CardContent>
               </Card>
 
-              <Card className="text-center border-golf-green/20 bg-white">
+              <Card className="text-center border-masters-gold/20 bg-white">
                 <CardHeader className="pb-2">
-                  <Target className="h-8 w-8 text-golf-green mx-auto mb-2" />
-                  <CardTitle className="text-sm">Skills Challenges</CardTitle>
+                  <Target className="h-8 w-8 text-masters-gold mx-auto mb-2" />
+                  <CardTitle className="text-sm text-masters-green-deep">Skills Challenges</CardTitle>
                 </CardHeader>
                 <CardContent className="pt-0">
-                  <p className="text-xl font-bold text-golf-green mb-1">$10</p>
+                  <p className="text-xl font-bold text-masters-gold mb-1">$10</p>
                   <p className="text-xs text-muted-foreground">
                     per contest hole
                   </p>
@@ -538,8 +538,8 @@ export default function Index() {
             </div>
 
             <div className="grid md:grid-cols-2 gap-4 mt-6">
-              <div className="bg-white rounded-lg p-4 border border-golf-green/20">
-                <h4 className="font-semibold text-golf-green-dark mb-3 text-center">
+              <div className="bg-white rounded-lg p-4 border border-masters-gold/20">
+                <h4 className="font-semibold text-masters-green-deep mb-3 text-center">
                   Closest to Pin
                 </h4>
                 <p className="text-sm text-muted-foreground text-center mb-2">
@@ -552,8 +552,8 @@ export default function Index() {
                 </ul>
               </div>
 
-              <div className="bg-white rounded-lg p-4 border border-golf-green/20">
-                <h4 className="font-semibold text-golf-green-dark mb-3 text-center">
+              <div className="bg-white rounded-lg p-4 border border-masters-gold/20">
+                <h4 className="font-semibold text-masters-green-deep mb-3 text-center">
                   Long Drive
                 </h4>
                 <p className="text-sm text-muted-foreground text-center mb-2">
@@ -568,7 +568,7 @@ export default function Index() {
             </div>
 
             <div className="mt-6 text-center">
-              <Badge className="bg-golf-green/10 text-golf-green-dark border-golf-green/20">
+              <Badge className="bg-masters-gold/10 text-masters-green-deep border-masters-gold/20">
                 $100 Buy-in per Player • Total Prize Pool: $400
               </Badge>
             </div>
@@ -580,7 +580,7 @@ export default function Index() {
       <section id="travel" className="py-20 px-4 bg-white/50">
         <div className="container mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-golf-green-dark mb-4">
+            <h2 className="text-4xl font-bold text-masters-green-deep mb-4">
               Travel & Accommodation
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
@@ -590,14 +590,14 @@ export default function Index() {
 
           <div className="grid lg:grid-cols-2 gap-12">
             <div>
-              <Card className="border-golf-green/20">
+              <Card className="border-masters-green/20">
                 <CardHeader>
-                  <Plane className="h-8 w-8 text-golf-green mb-2" />
-                  <CardTitle>Getting There</CardTitle>
+                  <Plane className="h-8 w-8 text-masters-gold mb-2" />
+                  <CardTitle className="text-masters-green-deep">Getting There</CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <div>
-                    <h4 className="font-semibold text-golf-green-dark">
+                    <h4 className="font-semibold text-masters-green-deep">
                       Flight Information
                     </h4>
                     <p className="text-sm text-muted-foreground">
@@ -608,7 +608,7 @@ export default function Index() {
                     </p>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-golf-green-dark">
+                    <h4 className="font-semibold text-masters-green-deep">
                       Transportation
                     </h4>
                     <p className="text-sm text-muted-foreground">
@@ -624,15 +624,15 @@ export default function Index() {
             </div>
 
             <div>
-              <Card className="border-golf-green/20">
+              <Card className="border-masters-green/20">
                 <CardHeader>
-                  <Hotel className="h-8 w-8 text-golf-green mb-2" />
-                  <CardTitle>Accommodation</CardTitle>
+                  <Hotel className="h-8 w-8 text-masters-gold mb-2" />
+                  <CardTitle className="text-masters-green-deep">Accommodation</CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <Link to="/inn">
                     <div className="cursor-pointer">
-                      <h4 className="font-semibold text-golf-green-dark hover:text-golf-green transition-colors">
+                      <h4 className="font-semibold text-masters-green-deep hover:text-masters-gold transition-colors">
                         Inn at Gamble Sands
                       </h4>
                       <p className="text-sm text-muted-foreground">
@@ -644,7 +644,7 @@ export default function Index() {
                     </div>
                   </Link>
                   <div>
-                    <h4 className="font-semibold text-golf-green-dark">
+                    <h4 className="font-semibold text-masters-green-deep">
                       Room Details
                     </h4>
                     <p className="text-sm text-muted-foreground">
@@ -660,15 +660,15 @@ export default function Index() {
           </div>
 
           <div className="mt-12">
-            <Card className="border-golf-green/20">
+            <Card className="border-masters-green/20">
               <CardHeader>
-                <Clock className="h-8 w-8 text-golf-green mb-2" />
-                <CardTitle>Daily Schedule</CardTitle>
+                <Clock className="h-8 w-8 text-masters-gold mb-2" />
+                <CardTitle className="text-masters-green-deep">Daily Schedule</CardTitle>
               </CardHeader>
               <CardContent>
                 <div className="grid md:grid-cols-3 gap-6">
                   <div>
-                    <h4 className="font-semibold text-golf-green-dark mb-2">
+                    <h4 className="font-semibold text-masters-green-deep mb-2">
                       Friday, September 6
                     </h4>
                     <ul className="text-sm text-muted-foreground space-y-1">
@@ -685,7 +685,7 @@ export default function Index() {
                     </ul>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-golf-green-dark mb-2">
+                    <h4 className="font-semibold text-masters-green-deep mb-2">
                       Saturday, September 7
                     </h4>
                     <ul className="text-sm text-muted-foreground space-y-1">
@@ -696,7 +696,7 @@ export default function Index() {
                     </ul>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-golf-green-dark mb-2">
+                    <h4 className="font-semibold text-masters-green-deep mb-2">
                       Sunday, September 8
                     </h4>
                     <ul className="text-sm text-muted-foreground space-y-1">
@@ -713,11 +713,11 @@ export default function Index() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-golf-green-dark text-white py-12 px-4">
+      <footer className="bg-masters-green-deep text-white py-12 px-4">
         <div className="container mx-auto text-center">
-          <Trophy className="h-12 w-12 mx-auto mb-4" />
+          <Trophy className="h-12 w-12 mx-auto mb-4 text-masters-gold" />
           <h3 className="text-2xl font-bold mb-2">Fore the Boy</h3>
-          <p className="text-golf-green-light mb-4">
+          <p className="text-masters-cream mb-4">
             September 6-8, 2024 • Gamble Sands, WA
           </p>
         </div>
