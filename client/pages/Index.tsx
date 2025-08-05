@@ -644,7 +644,7 @@ export default function Index() {
                     </div>
                   </Link>
                   <div>
-                    <h4 className="font-semibold text-golf-green-dark">
+                    <h4 className="font-semibold text-masters-green-deep">
                       Room Details
                     </h4>
                     <p className="text-sm text-muted-foreground">
