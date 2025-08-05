@@ -597,7 +597,7 @@ export default function Index() {
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <div>
-                    <h4 className="font-semibold text-golf-green-dark">
+                    <h4 className="font-semibold text-masters-green-deep">
                       Flight Information
                     </h4>
                     <p className="text-sm text-muted-foreground">
