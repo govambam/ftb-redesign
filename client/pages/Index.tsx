@@ -396,10 +396,10 @@ export default function Index() {
               </CardContent>
             </Card>
 
-            <Card className="border-golf-green/20">
+            <Card className="border-masters-green/20">
               <CardHeader>
-                <Users className="h-8 w-8 text-golf-green mb-2" />
-                <CardTitle>2-Man Stableford Scramble</CardTitle>
+                <Users className="h-8 w-8 text-masters-gold mb-2" />
+                <CardTitle className="text-masters-green-deep">2-Man Stableford Scramble</CardTitle>
                 <CardDescription>
                   Quicksands Par 3 Course (14 holes)
                 </CardDescription>
