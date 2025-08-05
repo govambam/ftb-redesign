@@ -632,7 +632,7 @@ export default function Index() {
                 <CardContent className="space-y-4">
                   <Link to="/inn">
                     <div className="cursor-pointer">
-                      <h4 className="font-semibold text-golf-green-dark hover:text-golf-green transition-colors">
+                      <h4 className="font-semibold text-masters-green-deep hover:text-masters-gold transition-colors">
                         Inn at Gamble Sands
                       </h4>
                       <p className="text-sm text-muted-foreground">
