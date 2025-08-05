@@ -102,7 +102,7 @@ export default function Index() {
             <Link to="/scoring">
               <Button
                 size="lg"
-                className="bg-golf-green hover:bg-golf-green-dark w-full sm:w-auto"
+                className="bg-masters-gold hover:bg-masters-gold-dark w-full sm:w-auto"
               >
                 View Scoring Format
               </Button>
@@ -110,7 +110,7 @@ export default function Index() {
             <Button
               size="lg"
               variant="outline"
-              className="border-golf-green text-golf-green hover:bg-golf-green/5 w-full sm:w-auto"
+              className="border-masters-gold text-masters-gold hover:bg-masters-gold/10 w-full sm:w-auto"
               onClick={() =>
                 document
                   .getElementById("courses")
