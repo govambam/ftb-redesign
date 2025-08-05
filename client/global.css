@@ -132,4 +132,18 @@
     font-variant-numeric: normal;
     letter-spacing: normal;
   }
+
+  /* Enhanced serif styling for headings */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Playfair Display", "Times New Roman", "Georgia", serif;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+  }
+
+  /* Masters-inspired elegant text styling */
+  .masters-elegant {
+    font-family: "Playfair Display", "Times New Roman", "Georgia", serif;
+    font-weight: 500;
+    letter-spacing: 0.025em;
+  }
 }
