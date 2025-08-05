@@ -713,11 +713,11 @@ export default function Index() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-golf-green-dark text-white py-12 px-4">
+      <footer className="bg-masters-green-deep text-white py-12 px-4">
         <div className="container mx-auto text-center">
-          <Trophy className="h-12 w-12 mx-auto mb-4" />
+          <Trophy className="h-12 w-12 mx-auto mb-4 text-masters-gold" />
           <h3 className="text-2xl font-bold mb-2">Fore the Boy</h3>
-          <p className="text-golf-green-light mb-4">
+          <p className="text-masters-cream mb-4">
             September 6-8, 2024 • Gamble Sands, WA
           </p>
         </div>
