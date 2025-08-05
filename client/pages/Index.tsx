@@ -86,12 +86,12 @@ export default function Index() {
       {/* Hero Section */}
       <section className="py-12 md:py-20 px-4">
         <div className="container mx-auto text-center">
-          <Badge className="mb-4 bg-golf-green text-white text-sm md:text-base">
+          <Badge className="mb-4 bg-masters-gold text-white text-sm md:text-base">
             September 6-8, 2024
           </Badge>
-          <h1 className="text-3xl sm:text-5xl md:text-7xl font-bold text-golf-green-dark mb-6 leading-tight">
+          <h1 className="text-3xl sm:text-5xl md:text-7xl font-bold text-masters-green-deep mb-6 leading-tight">
             Fore the Boy
-            <span className="block text-golf-green">Golf Getaway</span>
+            <span className="block text-masters-gold">Golf Getaway</span>
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto px-4">
             Celebrating another year with Patrick Triggs with an epic weekend of
