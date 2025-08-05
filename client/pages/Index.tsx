@@ -449,21 +449,21 @@ export default function Index() {
                 </h4>
                 <p className="text-xs text-muted-foreground">Birthday Legend</p>
               </div>
-              <div className="bg-white rounded-lg p-4 border border-golf-green/20">
-                <Users className="h-8 w-8 text-golf-green mx-auto mb-2" />
-                <h4 className="font-semibold text-golf-green-dark">
+              <div className="bg-white rounded-lg p-4 border border-masters-gold/20">
+                <Users className="h-8 w-8 text-masters-gold mx-auto mb-2" />
+                <h4 className="font-semibold text-masters-green-deep">
                   Ivan Gomez
                 </h4>
               </div>
-              <div className="bg-white rounded-lg p-4 border border-golf-green/20">
-                <Users className="h-8 w-8 text-golf-green mx-auto mb-2" />
-                <h4 className="font-semibold text-golf-green-dark">
+              <div className="bg-white rounded-lg p-4 border border-masters-gold/20">
+                <Users className="h-8 w-8 text-masters-gold mx-auto mb-2" />
+                <h4 className="font-semibold text-masters-green-deep">
                   Jack Cavanaugh
                 </h4>
               </div>
-              <div className="bg-white rounded-lg p-4 border border-golf-green/20">
-                <Users className="h-8 w-8 text-golf-green mx-auto mb-2" />
-                <h4 className="font-semibold text-golf-green-dark">
+              <div className="bg-white rounded-lg p-4 border border-masters-gold/20">
+                <Users className="h-8 w-8 text-masters-gold mx-auto mb-2" />
+                <h4 className="font-semibold text-masters-green-deep">
                   Marshall Raiskin
                 </h4>
               </div>
