@@ -63,16 +63,16 @@ function CountdownTimer() {
 
   if (isCountdownFinished) {
     return (
-      <p className="text-lg md:text-xl text-masters-gold font-medium mt-4">
-        🏆 Tournament Day!
+      <p className="text-lg md:text-xl text-masters-green font-medium mt-4">
+        <span className="text-masters-gold-accent">🏆</span> Tournament Day!
       </p>
     );
   }
 
   return (
-    <p className="text-lg md:text-xl text-masters-gold mt-4 countdown-text">
-      Tournament starts in {timeLeft.days} days, {timeLeft.hours} hours, and{" "}
-      {timeLeft.minutes} minutes
+    <p className="text-lg md:text-xl text-masters-green mt-4 countdown-text">
+      Tournament starts in <span className="text-masters-gold font-semibold">{timeLeft.days} days</span>, <span className="text-masters-gold font-semibold">{timeLeft.hours} hours</span>, and{" "}
+      <span className="text-masters-gold font-semibold">{timeLeft.minutes} minutes</span>
     </p>
   );
 }
