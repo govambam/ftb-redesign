@@ -309,7 +309,7 @@ export default function Index() {
                     <ChevronDown className="h-4 w-4 text-masters-gold/60 rotate-[-90deg] group-hover:translate-x-1 transition-transform" />
                   </div>
                   <CardDescription>
-                    Par 3 Course • 14 Holes ��� Short Course Challenge
+                    Par 3 Course • 14 Holes • Short Course Challenge
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
@@ -484,13 +484,13 @@ export default function Index() {
             </div>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
-              <Card className="text-center border-golf-green/20 bg-white">
+              <Card className="text-center border-masters-gold/20 bg-white">
                 <CardHeader className="pb-2">
-                  <Trophy className="h-8 w-8 text-golf-green mx-auto mb-2" />
-                  <CardTitle className="text-sm">Overall Champion</CardTitle>
+                  <Trophy className="h-8 w-8 text-masters-gold mx-auto mb-2" />
+                  <CardTitle className="text-sm text-masters-green-deep">Overall Champion</CardTitle>
                 </CardHeader>
                 <CardContent className="pt-0">
-                  <p className="text-xl font-bold text-golf-green mb-1">$120</p>
+                  <p className="text-xl font-bold text-masters-gold mb-1">$120</p>
                   <p className="text-xs text-muted-foreground">
                     Highest Stableford (Scarecrow + Gamble Sands + Team Score)
                   </p>
