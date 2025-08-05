@@ -9,7 +9,7 @@
    * A different format will require also updating the theme in tailwind.config.ts.
   */
   :root {
-    --background: 0 0% 98%;
+    --background: 43 25% 98%;
     --foreground: 155 15% 15%;
 
     --card: 0 0% 100%;
