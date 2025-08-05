@@ -348,10 +348,10 @@ export default function Index() {
           </div>
 
           <div className="grid lg:grid-cols-2 gap-8 mb-12">
-            <Card className="border-golf-green/20">
+            <Card className="border-masters-green/20">
               <CardHeader>
-                <Trophy className="h-8 w-8 text-golf-green mb-2" />
-                <CardTitle>Modified Stableford Scoring</CardTitle>
+                <Trophy className="h-8 w-8 text-masters-gold mb-2" />
+                <CardTitle className="text-masters-green-deep">Modified Stableford Scoring</CardTitle>
                 <CardDescription>
                   Scarecrow & Gamble Sands Rounds
                 </CardDescription>
