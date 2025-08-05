@@ -590,10 +590,10 @@ export default function Index() {
 
           <div className="grid lg:grid-cols-2 gap-12">
             <div>
-              <Card className="border-golf-green/20">
+              <Card className="border-masters-green/20">
                 <CardHeader>
-                  <Plane className="h-8 w-8 text-golf-green mb-2" />
-                  <CardTitle>Getting There</CardTitle>
+                  <Plane className="h-8 w-8 text-masters-gold mb-2" />
+                  <CardTitle className="text-masters-green-deep">Getting There</CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <div>
