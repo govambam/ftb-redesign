@@ -102,7 +102,7 @@ export default function Index() {
             <Link to="/scoring">
               <Button
                 size="lg"
-                className="bg-masters-gold hover:bg-masters-gold-dark w-full sm:w-auto"
+                className="bg-masters-green hover:bg-masters-green-deep w-full sm:w-auto"
               >
                 View Scoring Format
               </Button>
